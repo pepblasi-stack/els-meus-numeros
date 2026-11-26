@@ -1,7 +1,7 @@
 /* Els Meus Números — service worker
    Desa l'app al mòbil perquè funcioni sense internet.
    IMPORTANT: canvia VERSIO a cada publicació perquè l'iPhone detecti la versió nova. */
-const VERSIO = '1.8.0';
+const VERSIO = '1.9.0';
 const CACHE = 'emn-' + VERSIO;
 const FITXERS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
